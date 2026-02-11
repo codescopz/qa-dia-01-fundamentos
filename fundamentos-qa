@@ -1,0 +1,49 @@
+Fundamentos de Quality Assurance
+Diferença entre QA e Tester
+
+Embora muitas vezes usados como sinônimos, QA (Quality Assurance) e Tester possuem focos diferentes dentro do processo de desenvolvimento de software.
+
+QA (Quality Assurance)
+
+QA está relacionado à prevenção de defeitos.
+O profissional de QA atua garantindo a qualidade do processo como um todo.
+
+Principais responsabilidades:
+Garantir que os requisitos estejam claros
+Participar do refinamento com o time
+Definir estratégias de teste
+Melhorar processos
+Prevenir falhas antes que aconteçam
+O QA tem uma visão mais estratégica e preventiva.
+
+🔹 Tester
+
+O Tester está mais focado na identificação de defeitos no produto.
+
+Principais responsabilidades:
+
+Executar casos de teste
+Validar funcionalidades
+Reportar bugs
+Garantir que o sistema funcione conforme o esperado
+O foco do Tester é encontrar problemas no software já desenvolvido.
+
+Resumo prático
+
+✔ QA = Prevenção de falhas (processo)
+✔ Tester = Detecção de falhas (produto)
+
+Enquanto o Tester valida se o sistema funciona corretamente, o QA trabalha para que o sistema já nasça com qualidade.
+
+Aplicação prática
+
+Em um sistema de e-commerce, por exemplo:
+
+O QA participa do refinamento da funcionalidade de pagamento, garantindo que os critérios de aceite estejam claros.
+O Tester executa os testes de pagamento e reporta erros, caso existam.
+
+Conclusão
+
+Entender a diferença entre QA e Tester é essencial para compreender o papel estratégico da qualidade dentro de um time ágil.
+
+A qualidade não é apenas testar — é construir processos que evitem falhas desde o início.
